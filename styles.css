@@ -312,6 +312,22 @@ header .row {
   font-weight: 500;
   color: rgb(36, 62, 99);
   font-size: 16px;
+  transition: border-color 300ms;
+}
+
+.header__email--input:hover {
+  border-color: rgb(160 174 192)
+}
+
+.header__email--input:focus,
+.header__email--input:active {
+  border-color: rgb(100 21 255);
+  outline: none;
+}
+
+.header__email--input::placeholder {
+  font-weight: 500;
+  color: rgb(158 170 189);
 }
 
 .header__email--btn {
